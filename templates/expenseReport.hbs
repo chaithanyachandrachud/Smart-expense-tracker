@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Report</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 30px;
+        }
+        h1 {
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h1>Expense Report</h1>
+
+    <h3>Total Expense: ₹{{totalExpense}}</h3>
+
+    <table>
+        <tr>
+            <th>Title</th>
+            <th>Amount</th>
+            <th>Category</th>
+            <th>Date</th>
+        </tr>
+
+        {{#each expenses}}
+        <tr>
+            <td>{{this.title}}</td>
+            <td>{{this.amount}}</td>
+            <td>{{this.category}}</td>
+            <td>{{this.date}}</td>
+        </tr>
+        {{/each}}
+    </table>
+</body>
+</html>
